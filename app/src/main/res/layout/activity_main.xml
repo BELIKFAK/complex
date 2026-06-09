@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_background"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:background="@drawable/header_background"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SportComplex Control"
+            android:textColor="@color/white"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Загрузка данных"
+            android:textColor="@color/white"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:fillViewport="false"
+        android:padding="8dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/navDashboard"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/nav_button_background"
+                android:minWidth="92dp"
+                android:text="Главная"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/navClients"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/nav_button_background"
+                android:minWidth="92dp"
+                android:text="Клиенты"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/navSections"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/nav_button_background"
+                android:minWidth="92dp"
+                android:text="Секции"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/navSubscriptions"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/nav_button_background"
+                android:minWidth="112dp"
+                android:text="Абонементы"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/navSchedule"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/nav_button_background"
+                android:minWidth="112dp"
+                android:text="Расписание"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/navAttendance"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/nav_button_background"
+                android:minWidth="120dp"
+                android:text="Посещения"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/navReports"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:background="@drawable/nav_button_background"
+                android:minWidth="92dp"
+                android:text="Отчеты"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <FrameLayout
+        android:id="@+id/contentFrame"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <include
+            android:id="@+id/screenDashboard"
+            layout="@layout/screen_dashboard" />
+
+        <include
+            android:id="@+id/screenClients"
+            layout="@layout/screen_clients"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/screenSections"
+            layout="@layout/screen_sections"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/screenSubscriptions"
+            layout="@layout/screen_subscriptions"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/screenSchedule"
+            layout="@layout/screen_schedule"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/screenAttendance"
+            layout="@layout/screen_attendance"
+            android:visibility="gone" />
+
+        <include
+            android:id="@+id/screenReports"
+            layout="@layout/screen_reports"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

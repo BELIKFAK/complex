@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="page_background">#F3F6F4</color>
+    <color name="header_green">#2F6F5E</color>
+    <color name="panel_border">#CCD8D2</color>
+    <color name="button_green">#3F7D6A</color>
+    <color name="button_green_dark">#2F5F51</color>
+    <color name="warning_red">#A33131</color>
+    <color name="muted_text">#59645F</color>
+</resources>
